@@ -1,7 +1,7 @@
 {
-    "version_code":  3,
-    "version_name":  "1.0.2",
-    "url":  "https://github.com/w1838222571W/dividend-picker-app/releases/download/v1.0.2/divpicker-debug.apk",
-    "notes":  "1.0.2：① 屏幕旋转改为三态锁定——横屏后可锁定在横屏，不再点一下就误转回竖屏；② 类型/名称/下次分红三列支持双击右缘解锁后拖拽调宽。",
+    "version_code":  4,
+    "version_name":  "1.0.3",
+    "url":  "https://github.com/w1838222571W/dividend-picker-app/releases/download/v1.0.3/divpicker-debug.apk",
+    "notes":  "1.0.3：搜索到筛选池外的 A 股/ETF/基金时，建议项点「＋ 入池」即可拉取并加入选股池（淡蓝底，行内「移出」可移除），手动加入的标的在本机持久化；空池也能展示。",
     "mandatory":  false
 }
