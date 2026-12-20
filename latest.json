@@ -1,7 +1,7 @@
 {
-    "version_code":  6,
-    "version_name":  "1.0.5",
-    "url":  "https://github.com/w1838222571W/dividend-picker-app/releases/download/v1.0.5/divpicker-debug.apk",
-    "notes":  "1.0.5：更新检测加固——清单拉取失败自动退避重试 2 次、启动进入主页后补检一次；新增每 30 分钟后台自动检测更新（设置页可开关，默认开），并用上次成功清单兜底；下载提供国内反代镜像入口（直链备用）。全市场搜索索引落盘缓存，App 重启后免重拉、首搜更快。",
+    "version_code":  7,
+    "version_name":  "1.0.6",
+    "url":  "https://github.com/w1838222571W/dividend-picker-app/releases/download/v1.0.6/divpicker-debug.apk",
+    "notes":  "1.0.6：① 拖拽重做——列宽按住表头右缘把手直接左右拖动（免解锁、宽热区），长按表头约0.25秒后拖动调换列顺序；② 详情页板块可单独开关（股东户数/资金流向/持仓预估/价位区间/评分拆解/走势/绩效/费率/财务/主营/公告/分红表）；③ 行内加持仓、移出池、拉黑；④ 拉黑冷却期（7/30/90天或永久，可设置），期内不再进池，可手动恢复；⑤ 新增持仓筛选按钮；规则说明默认折叠。",
     "mandatory":  false
 }
